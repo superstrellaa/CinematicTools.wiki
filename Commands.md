@@ -103,3 +103,4 @@ NPCs can be used as animated actors in your scenes.
 
 - [NPCs System](./NPC)
 - [FAQ](./FAQ)
+- [Getting Started](./Getting-Started)
