@@ -10,7 +10,7 @@ Welcome to the official wiki for **CinematicTools**, the Fabric port and extensi
 
 - [Getting Started](./Getting-Started)
 - [Commands Overview](./Commands)
-- [NPC System](./NPC)
+- [NPCs System](./NPC)
 - [Frequently Asked Questions (FAQ)](./FAQ)
 
 ---
