@@ -22,12 +22,6 @@ To use CinematicTools, you must have the following installed:
    - [CurseForge](https://curseforge.com/minecraft/mc-mods/cinematictools)
 
 2. Place all `.jar` files in your `mods` folder.
-.minecraft/
-└── mods/
-├── cinematictools-x.x.x.jar
-├── fabric-api-x.x.x.jar
-├── geckolib-x.x.x.jar
-└── creativecore-x.x.x.jar
 
 3. Launch Minecraft using the **Fabric Loader** profile.
 
