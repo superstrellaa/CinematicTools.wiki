@@ -82,16 +82,16 @@ Or for faster movement:
 
 ### ❓ Where are cinematics saved?
 
-Cinematics are saved server-side, typically in:
+Cinematics are saved server-side, as NBTs in the world:
 
 ```
-.minecraft/saves/<world>/cinematics/
+.minecraft/saves/<world>
 ```
 
-You can load them using:
+You can play them using:
 
 ```bash
-/cinematic-client load <name>
+/cinematic-server start <cinematic> <players>
 ```
 
 ---
