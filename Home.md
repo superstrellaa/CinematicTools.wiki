@@ -30,6 +30,7 @@ All download links and setup instructions are in the [README](https://github.com
 ## 🆕 What’s New
 
 > Latest release: **v1.2.2** (It may be outdated)
+
 See the [Releases](https://github.com/superstrellaa/CinematicTools/releases) page for changelogs and downloads.
 
 ---
