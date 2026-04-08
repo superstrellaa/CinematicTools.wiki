@@ -29,7 +29,7 @@ All download links and setup instructions are in the [README](https://github.com
 
 ## 🆕 What’s New
 
-> Latest release: **v1.2.2** (It may be outdated)
+> Latest release: **v1.2.2** | **v.1.3.0** for **Minecraft 1.21.1**
 
 See the [Releases](https://github.com/superstrellaa/CinematicTools/releases) page for changelogs and downloads.
 
